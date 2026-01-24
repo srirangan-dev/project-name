@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <title>sri</title>
+    </head>
+    <body>
+       
+   <button id= "sj" >2</button>
+    <script>
+       let btn= document.getElementById('sj');
+
+    //    btn.addEventListener('click', (event)=>{
+    //     btn.textContent='clicked';
+    //     console.log('clicked');
+    //    });
+       
+    //    btn.addEventListener('mouseover', (event)=>{
+        //     btn.textContent='Not clicked';
+        //     console.log('hover');
+        //    });
+        
+        
+        //    btn.addEventListener('mouseout', (event)=>{
+            //     btn.textContent='out';
+            //     console.log('mouse out');
+            //    });
+            
+            
+                   document.addEventListener('keydown', (event)=>{
+                    // btn.textContent='clicked';
+                    console.log(event.key);
+
+                    switch(event.key){
+                        case 'ArrowUp':btn.textContent=Number(btn.textContent)+1;
+                        break;
+                        case 'ArrowDown':btn.textContent=Number(btn.textContent)-1;
+                        break;
+
+
+
+
+                    }
+
+                   });
+                   
+            
+            </script>
+    </body>
+
+</html>
